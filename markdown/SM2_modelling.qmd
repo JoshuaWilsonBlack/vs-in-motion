@@ -370,7 +370,7 @@ QB1_mean_plot
 ```
 
 We now combine @fig-k-vs and @fig-c-vs into a single plot and save it to become
-Figure 6 in the paper.
+Figure 8 in the paper.
 
 ```{r}
 #| fig-cap: |
@@ -2142,7 +2142,7 @@ age_change_preds %>%
   geom_errorbar(position = position_dodge(width=0.7), linewidth=1) +
   geom_point(position = position_dodge(width=0.7), size=2) +
   labs(
-    x = "Difference from 50 months to 60 months (Lobanov 2.0)",
+    x = "Difference from 4;2 to 5 (Lobanov 2.0)",
     y = NULL,
     colour = "Gender"
   )
@@ -2174,7 +2174,7 @@ subset_change <- age_change_preds %>%
   geom_errorbar(position = position_dodge(width=0.7), linewidth=1) +
   geom_point(position = position_dodge(width=0.7), size=2) +
   labs(
-    x = "Difference from 50 months to 60 months (Lobanov 2.0)",
+    x = "Difference from 4;2 to 5 (Lobanov 2.0)",
     y = NULL,
     colour = "Gender"
   )
